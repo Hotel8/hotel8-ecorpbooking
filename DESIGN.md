@@ -21,7 +21,7 @@
 | Announcements delivery | Sentin8:Post |
 | Leisure booking funnel | Hotel8:eBooking |
 | Corporate client setup, rate negotiation | Hotel8 sales (service-side) |
-| Corporate `/admin` configuration | Service RFW admin surface |
+| Corporate `/admin` configuration | Service SDUI admin surface |
 | Token custody, session issuance, authorization decision | Sentin8:Auth + Shield (BFF token guardian) |
 
 ### System context
@@ -325,9 +325,9 @@ graph TD
   when both apply to one stay is an open revenue decision (the rate-mix
   itself - company-scoped negotiated-only availability - is implemented, §4).
 - The corporate sales-side `/admin` configuration rides the Hotel8:PMS admin
-  RFW pages (companies roster, credit methods, user bindings, negotiated-rate
+  SDUI pages (companies roster, credit methods, user bindings, negotiated-rate
   links - pms/DESIGN.md §4); a dedicated in-app admin console for hotel sales
-  staff is not planned - Dash renders the RFW pages.
+  staff is not planned - Dash renders the SDUI pages.
 
 The SSO-free first-admin provisioning, multi-company binding, and
 credit-method checkout surfacing are implemented (§4; the Request Access

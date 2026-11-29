@@ -115,7 +115,7 @@ session's company membership.
   credit-approval state owned by hotel sales; the UI awaits server approval
   data.
 * Corporate `/admin` (branding, company codes, rate assignment, user
-  approval) is a service-side RFW surface.
+  approval) is a service-side SDUI surface.
 * Expense-integration hooks (TMS exports) are out of scope by design.
 
 ---

@@ -33,7 +33,7 @@
 | SSO-free first-admin provisioning |Request Access provisions the first corporate admin (no-IdP companies); idempotent |
 | Credit-method surfacing |checkout reads the company's approved credit methods (post-pay / bill-to-company) - approval state is live, not a static flag |
 | Traveler company bindings + role roster |`pms.company_users` read/write via the corporate surfaces (profiles carry role-at-company) |
-| Corporate `/admin` (branding, codes, rate assignment) |hotel-sales side: PMS admin RFW "Corporate" page (companies roster, credit methods, user bindings, rate links) rendered by Dash |
+| Corporate `/admin` (branding, codes, rate assignment) |hotel-sales side: PMS admin SDUI "Corporate" page (companies roster, credit methods, user bindings, rate links) rendered by Dash |
 | Corporate invoicing execution |delegated - Bill8:Ledger (server-side) |
 | Expense/TMS export |out of scope |
 | Leisure booking |delegated - Hotel8:eBooking |
